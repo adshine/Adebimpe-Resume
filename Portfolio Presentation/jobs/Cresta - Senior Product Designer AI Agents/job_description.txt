@@ -1,0 +1,57 @@
+POSITION: Senior Product Designer, AI Agents  
+COMPANY: Cresta
+LOCATION: Canada (Remote)
+DEPARTMENT: Design
+TYPE: Full-time
+
+COMPANY OVERVIEW:
+Cresta is on a mission to turn every customer conversation into a competitive advantage by unlocking the true potential of the contact center. The platform combines AI and human intelligence to help contact centers discover customer insights, automate conversations and inefficient processes, and empower every team member to work smarter and faster. Born from the prestigious Stanford AI lab, Cresta's co-founder and chairman is Sebastian Thrun (genius behind Google X, Waymo, Udacity). Leadership includes CEO Ping Wu (co-founder of Google Contact Center AI and Vertex AI platform) and co-founder Tim Shi (early member of OpenAI). Valued at $1.6B with $276M funding from Greylock, Sequoia Capital, and Tiger Global.
+
+ROLE DESCRIPTION:
+Designing for AI Agents at Cresta isn't limited to voice or chat experiences of how end users interact with AI Agents—it also involves everything that makes those interactions possible behind the scenes (think "Hidden Depths Iceberg"). This includes self-serve capabilities such as AI Agent builder, model training, testing and evaluation tools, and conversation intelligence features like discovery and insights. Because Cresta is the unified platform for both human and AI Agents, you'll design how different personas within the contact center collaborate with AI Agents.
+
+RESPONSIBILITIES:
+- Own critical 0→1 and 1→N experiences for AI Agent products
+- Work tightly with world-class research/PM/eng and design teams to help enterprises deploy AI agents that resolve customer issues, accelerate sales, and amplify human performance
+- Own end-to-end design process across AI Agent surfaces (chat, voice UIs) as well as builder, training, and tooling ecosystem: research synthesis → interaction/IA → visual polish → production handoff and iteration
+- Prototype quickly (Figma, Cursor, Claude, Voice API, etc.) to explore UI paradigms, LLM prompts, tools, and guardrail UX; validate via user studies and experiments. Prototypes suitable for both internal communication and external sales demos
+- Translate latest AI/LLM capabilities into intuitive experiences that set correct expectations, expose appropriate controls, and support grounding, verification, and human-in-the-loop workflows
+- Champion the users—whether customers (enterprise users) or customers' customers (end users), through research and insights that drive design decisions
+- Shape product strategy by collaborating with PMs, Engineers, ML researchers, Customer Success, Sales and Marketing to define features and requirements
+- Push the envelope by driving toward design solutions that are functional, delightful, innovative, and optimized for simplicity
+
+QUALIFICATIONS REQUIRED:
+- 3–8+ years of product/UX design with shipped, complex B2B or systems work (show flows, not just UI)
+- Strong portfolio showcasing user-centric design thinking, polished UI craftsmanship, and innovative interaction paradigms
+- Excellence in prototyping: skilled at using tools like Cursor, Claude Code, V0, or latest AI tools to build realistic prototypes
+- Working knowledge of LLM/agent concepts (prompting, tools/functions, grounding/RAG, evaluation, failure modes) and how they shape UX (steerability, corrections, verification)
+- Bias for action: take initiative, high-agency, comfortable working in fast cycles, and tackling ambiguity
+- Deep curiosity about underlying tech of products, and learn quickly
+
+COMPANY CULTURE:
+- Stanford AI lab origins with world-class research team
+- High-bar talent density ("100x engineers" environment)
+- Fast-paced but deeply human culture
+- Strong ownership combined with collaboration
+- Flexible remote work with hybrid model
+- Culture of mentorship and continuous learning
+- Shared commitment to solving real customer problems
+
+PERKS & BENEFITS:
+- Variety of medical, dental, and vision plans
+- Paid parental leave
+- Monthly Health & Wellness allowance
+- Work from home office stipend
+- Lunch reimbursement for in-office employees
+- PTO: 3 weeks in Canada
+- Compensation includes base salary, equity, and benefits
+
+NOTABLE CUSTOMERS:
+Intuit, Cox, Nature, Harvard Business Review
+
+KEY TECHNOLOGIES:
+- Ocean-1 AI model (foundational model for contact centers)
+- Cresta Opera (no-code Generative AI platform)
+- Integration with Claude, GPT-4, Falcon-40b
+- Agent Assist, Knowledge Assist, Auto Summarization
+- Real-time coaching and conversation intelligence

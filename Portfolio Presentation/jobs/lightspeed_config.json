@@ -1,0 +1,43 @@
+{
+  "job_info": {
+    "company": "Lightspeed",
+    "position": "Senior Product Designer - Browse/Search UX", 
+    "job_id": "6487552",
+    "application_date": "2025-09-04",
+    "applicant_name": "Adebimpe Daniel Omolaso",
+    "hiring_manager": "",
+    "department": "Product Design",
+    "location": "Toronto, Ontario, Canada",
+    "job_description_keywords": [
+      "product design",
+      "UX design", 
+      "UI design",
+      "e-commerce",
+      "marketplace design",
+      "search experience",
+      "catalog design",
+      "Figma",
+      "design systems",
+      "prototyping",
+      "user research",
+      "service design",
+      "B2B",
+      "retail technology"
+    ]
+  },
+  "template_vars": {
+    "applicant_name": "Adebimpe Daniel Omolaso",
+    "email": "danieladebimpe@gmail.com",
+    "phone": "4375522882",
+    "linkedin_handle": "adebimpeomolaso",
+    "linkedin_display": "linkedin.com/in/adebimpeomolaso",
+    "website": "adebimpeomolaso.com",
+    "location": "Toronto, ON (Available for hybrid work)",
+    "primary_color_rgb": "0,174,239",
+    "professional_summary": "Accomplished Senior Product Designer with 6+ years creating intuitive e-commerce and marketplace experiences for 11M+ users across fintech and retail platforms. Expert in search experience design and catalog optimization with proven track record of delivering design systems-compliant, scalable solutions through cross-functional collaboration and user-centered design principles. Specialized in transforming complex datasets into user-friendly interfaces that drive business growth and enhance customer satisfaction for multi-sided marketplaces.",
+    "technical_expertise": "\\begin{tabular}{p{0.32\\textwidth} p{0.32\\textwidth} p{0.32\\textwidth}}\n\\textbf{Design \\& Tools} & \\textbf{Methodologies} & \\textbf{Specialized Skills} \\\\\n\\small\n\\begin{itemize}[leftmargin=*, nosep]\n    \\item Figma (Expert - 6+ years)\n    \\item Adobe Creative Suite\n    \\item Design Systems Development\n    \\item Prototyping \\& Wireframing\n    \\item E-commerce Platforms\n\\end{itemize} &\n\\small\n\\begin{itemize}[leftmargin=*, nosep]\n    \\item User-Centered Design\n    \\item Service Design Practices\n    \\item User Research Methods\n    \\item Agile/Scrum\n    \\item Design Thinking\n\\end{itemize} &\n\\small\n\\begin{itemize}[leftmargin=*, nosep]\n    \\item Search \\& Catalog UX\n    \\item Marketplace Design\n    \\item B2B Platform Design\n    \\item Cross-functional Leadership\n    \\item Stakeholder Management\n\\end{itemize}\n\\end{tabular}",
+    "professional_experience": "\\begin{itemize}[leftmargin=0.15in, label={}]\n\n\\resumeSubheading\n{Senior Product Designer - Enterprise Applications}{LandNest Homes \\& Properties}\n{Remote}{Jan 2024 - Present}\n\\begin{itemize}\n    \\resumeItem{Marketplace Platform Design}{Architected Partner Platform serving 1,000+ users with search and catalog features, reducing onboarding time by 85\\% through intuitive self-service workflows}\n    \\resumeItem{Service Design Excellence}{Implemented comprehensive service design practices across B2B workflows, improving user task completion by 73\\% through research-driven optimization}\n    \\resumeItem{Design System Leadership}{Built scalable design system with 50+ reusable components optimized for e-commerce interfaces, accelerating development by 30\\%}\n    \\resumeItem{Cross-functional Collaboration}{Led design initiatives with engineering and product teams, streamlining search and discovery workflows for retail operations}\n    \\resumeItem{Stakeholder Engagement}{Presented design solutions to C-suite executives, integrating feedback from Sales, Marketing, and Operations teams}\n\\end{itemize}\n\n\\resumeSubheading\n{Lead Product Designer - Fintech Platform}{Reeple.ai}\n{Remote}{Mar 2023 - Dec 2023}\n\\begin{itemize}\n    \\resumeItem{E-commerce Integration Design}{Led UX/UI design for AI-powered platform serving 100K+ users, creating search and discovery experiences that achieved 95\\% satisfaction}\n    \\resumeItem{Multi-sided Platform Design}{Designed admin dashboards and customer-facing tools for marketplace operations, reducing support response time by 40\\%}\n    \\resumeItem{Data-Driven Search UX}{Conducted usability testing and A/B testing on search interfaces, iterating designs based on user behavior analytics}\n    \\resumeItem{Responsive Design Excellence}{Created responsive search and catalog experiences optimized for desktop, tablet, and mobile commerce}\n\\end{itemize}\n\n\\resumeSubheading\n{Senior UX/UI Designer - Enterprise Platform}{NowSite AI Marketing}\n{Remote}{Oct 2023 - Dec 2024}\n\\begin{itemize}\n    \\resumeItem{Marketplace Application Redesign}{Transformed platform serving 100,000+ users, improving search task completion by 73\\% through user research and service design}\n    \\resumeItem{B2B Search Optimization}{Redesigned contact center and catalog tools, reducing average handling time by 35\\% through streamlined search workflows}\n    \\resumeItem{Multi-language Marketplace Design}{Implemented accessibility features supporting 100+ languages for diverse global marketplace users}\n    \\resumeItem{Scalable Design Systems}{Expanded design system to support enterprise-grade e-commerce applications across multiple product lines}\n\\end{itemize}\n\n\\resumeSubheading\n{Product Designer - Investment Platform}{Investa.ng}\n{Lagos, Nigeria}{Sep 2020 - May 2022}\n\\begin{itemize}\n    \\resumeItem{Financial Marketplace Design}{Redesigned investment platform with advanced search and discovery features, increasing user activation by 45\\% and generating \\$180K revenue}\n    \\resumeItem{Multi-stakeholder Platform}{Created intuitive interfaces for investors, advisors, and administrators in a complex financial marketplace environment}\n    \\resumeItem{Search Experience Optimization}{Designed investment product search and filtering systems that reduced time-to-investment from 14 days to 3 days}\n\\end{itemize}\n\n\\end{itemize}",
+    "key_achievements": "\\begin{itemize}[leftmargin=0.15in, label=$\\bullet$]\n    \\item \\textbf{E-commerce Design Systems:} Built 3 scalable design systems optimized for marketplace and search experiences, used by 50+ developers across retail platforms\n    \\item \\textbf{Search Experience Optimization:} Designed search and catalog interfaces that improved user task completion rates by 73\\% and reduced search time by 60\\%\n    \\item \\textbf{Marketplace UX Research:} Conducted 200+ user interviews focused on e-commerce and B2B experiences, consistently achieving 90\\%+ satisfaction scores\n    \\item \\textbf{Multi-sided Platform Design:} Successfully designed interfaces for complex marketplace ecosystems serving retailers, wholesalers, and end customers\n    \\item \\textbf{Cross-functional Leadership:} Led design initiatives across product, engineering, and business teams in fast-paced retail technology environments\n\\end{itemize}",
+    "education_certifications": "\\textbf{3D Visual Effects Certificate} \\hfill Humber College, Toronto | 2023 - 2024 \\\\\n\\textbf{Master of Business Administration (MBA)} \\hfill Lagos State University | 2021 - 2024 \\\\\n\\textbf{Bachelor of Arts - English Language} \\hfill Obafemi Awolowo University | 2013 - 2017 \\\\\n\\textbf{Google UX Design Professional Certificate} \\hfill 2022"
+  }
+}

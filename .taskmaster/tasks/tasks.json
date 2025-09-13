@@ -1,0 +1,177 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Initialize Project Environment and Repository",
+        "description": "Set up the project repository, Python environment, and install required dependencies for LaTeX processing, NLP, and PDF generation.",
+        "details": "Create a Git repository. Set up a Python virtual environment. Install libraries such as PyLaTeX, pdfLaTeX/xelatex, spaCy, requests, BeautifulSoup, and any ML/NLP dependencies. Configure .gitignore and basic project structure.",
+        "testStrategy": "Verify environment setup by running a sample Python script that imports all required libraries and outputs a test message.",
+        "priority": "high",
+        "dependencies": [],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 2,
+        "title": "Develop LaTeX Resume Parser Module",
+        "description": "Implement a parser to extract structured data from the master LaTeX resume, including sections, skills, experiences, and projects.",
+        "details": "Write a parser that reads the LaTeX file, identifies section headers, and extracts content into a structured JSON format matching the specified resume data model. Handle common LaTeX formatting and edge cases.",
+        "testStrategy": "Run the parser on the master resume and validate the output JSON against expected structure and content.",
+        "priority": "high",
+        "dependencies": [
+          1
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 3,
+        "title": "Implement Resume Database Management",
+        "description": "Create a module to store, update, and retrieve structured resume components for dynamic assembly.",
+        "details": "Design a JSON-based storage system for resume components. Implement CRUD operations for personal info, skills, experiences, projects, etc. Ensure efficient access and update mechanisms.",
+        "testStrategy": "Add, update, and retrieve resume components; verify data integrity and correct structure.",
+        "priority": "medium",
+        "dependencies": [
+          2
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 4,
+        "title": "Build Job Description Input and Parsing Engine",
+        "description": "Enable input of job descriptions via text or URL and extract key requirements using NLP and web scraping.",
+        "details": "Implement CLI input for text and URLs. For URLs, use requests and BeautifulSoup to scrape job postings. Use spaCy or similar NLP tools to extract skills, qualifications, responsibilities, keywords, and company culture indicators. Output structured job analysis JSON.",
+        "testStrategy": "Input sample job descriptions (text and URL), verify correct extraction and structuring of job requirements.",
+        "priority": "high",
+        "dependencies": [
+          1
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 5,
+        "title": "Develop Semantic Matching and Scoring Engine",
+        "description": "Create algorithms to score and match candidate resume components to job requirements using semantic similarity.",
+        "details": "Implement semantic similarity scoring using NLP models (e.g., spaCy, sentence-transformers). Match skills, experiences, and projects to job requirements. Output relevance scores and matched components.",
+        "testStrategy": "Run matching on sample resume and job pairs; validate that top matches are relevant and scores are reasonable.",
+        "priority": "high",
+        "dependencies": [
+          3,
+          4
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 6,
+        "title": "Resume Tailoring and Content Generation Module",
+        "description": "Dynamically assemble tailored resume content, prioritizing and customizing sections based on job relevance.",
+        "details": "Use matching scores to reorder and select resume sections. Generate a job-specific professional summary and highlight relevant achievements. Adjust skills and project sections to emphasize job-specific keywords.",
+        "testStrategy": "Generate tailored resume content for various jobs; review for relevance, coherence, and alignment with job requirements.",
+        "priority": "high",
+        "dependencies": [
+          5
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 7,
+        "title": "LaTeX Resume Generation and Formatting",
+        "description": "Generate LaTeX source files for tailored resumes, preserving original design and ensuring ATS compatibility.",
+        "details": "Implement template-based LaTeX generation. Insert tailored content into the template, maintaining fonts, colors, and layout. Validate structure for ATS compatibility (e.g., avoid images, use standard section headers).",
+        "testStrategy": "Generate LaTeX files for tailored resumes; check for formatting consistency and ATS-friendly structure.",
+        "priority": "high",
+        "dependencies": [
+          6
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 8,
+        "title": "Automated PDF Compilation Pipeline",
+        "description": "Compile tailored LaTeX resumes to high-quality PDFs with error handling and file management.",
+        "details": "Integrate pdflatex/xelatex for automated compilation. Implement error handling for LaTeX compilation failures. Store both LaTeX and PDF files with job-specific naming and version control.",
+        "testStrategy": "Compile multiple tailored LaTeX files; verify PDF output quality, correct naming, and error handling.",
+        "priority": "high",
+        "dependencies": [
+          7
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 9,
+        "title": "Quality Assurance and ATS Optimization Module",
+        "description": "Implement checks for ATS compatibility, keyword density, grammar, and formatting for both LaTeX and PDF outputs.",
+        "details": "Integrate ATS scoring tools or implement rule-based checks. Use NLP for grammar and consistency validation. Analyze keyword density and adjust content if needed. Validate PDF for print and digital readiness.",
+        "testStrategy": "Run QA checks on generated resumes; ensure ATS scores meet targets, grammar is correct, and formatting is professional.",
+        "priority": "high",
+        "dependencies": [
+          8
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 10,
+        "title": "Command-Line Interface (CLI) Development",
+        "description": "Build a CLI for user interaction, including job input, progress indicators, and output management.",
+        "details": "Design CLI commands for job description input, resume tailoring, batch processing, and output retrieval. Implement progress indicators and clear user prompts. Provide access to version history and comparison features.",
+        "testStrategy": "Test all CLI commands for usability, correctness, and error handling. Simulate full user flows.",
+        "priority": "medium",
+        "dependencies": [
+          4,
+          8
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 11,
+        "title": "Batch Processing and Version Control System",
+        "description": "Enable processing of multiple job descriptions and manage outputs with clear versioning.",
+        "details": "Implement batch input handling. Process each job independently, generating tailored resumes for each. Organize outputs with job-specific names and maintain version history for comparison.",
+        "testStrategy": "Submit multiple job descriptions; verify that all tailored resumes are generated, named, and versioned correctly.",
+        "priority": "medium",
+        "dependencies": [
+          10
+        ],
+        "status": "pending",
+        "subtasks": []
+      },
+      {
+        "id": 12,
+        "title": "Comprehensive Logging and Error Handling",
+        "description": "Add robust logging and error handling across all modules for debugging and reliability.",
+        "details": "Implement logging for all major actions and errors. Ensure that failures in parsing, matching, generation, or compilation are logged with actionable messages. Provide fallback mechanisms where possible.",
+        "testStrategy": "Induce errors in each module and verify that logs are comprehensive and errors are handled gracefully.",
+        "priority": "medium",
+        "dependencies": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "status": "pending",
+        "subtasks": []
+      }
+    ],
+    "metadata": {
+      "created": "2025-08-31T21:19:39.771Z",
+      "updated": "2025-08-31T21:19:39.771Z",
+      "description": "Tasks for master context"
+    }
+  }
+}

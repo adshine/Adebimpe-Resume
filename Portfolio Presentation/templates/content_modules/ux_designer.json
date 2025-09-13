@@ -1,0 +1,141 @@
+{
+  "role_type": "ux_designer",
+  "professional_summaries": {
+    "senior": "Accomplished UX/UI Designer with {experience_years}+ years creating intuitive, accessible digital experiences for {user_scale}+ users across {industry_focus}. Expert in {specialization} with proven track record of delivering {key_methodology}-compliant, scalable solutions through cross-functional collaboration and user-centered design principles. Passionate about creating exceptional experiences that {value_proposition}.",
+    "mid_level": "Experienced UX Designer with {experience_years}+ years specializing in {specialization} for {industry_focus} applications. Skilled in {key_methodology} and {research_methods} with demonstrated ability to translate complex user needs into intuitive digital experiences. Proven track record of improving {key_metrics} through data-driven design decisions.",
+    "junior": "Emerging UX Designer with {experience_years} years of experience in {specialization}. Strong foundation in {key_methodology} and {design_tools} with hands-on experience in {project_types}. Passionate about creating user-centered designs that improve {key_metrics} and enhance overall user satisfaction."
+  },
+  "technical_expertise": {
+    "design_tools": [
+      "Figma (Expert - {figma_years}+ years)",
+      "Adobe Creative Suite (Photoshop, Illustrator, XD)",
+      "Sketch",
+      "InVision",
+      "Principle",
+      "Framer",
+      "Miro",
+      "Whimsical"
+    ],
+    "methodologies": [
+      "User-Centered Design",
+      "Design Thinking",
+      "Agile/Scrum",
+      "Lean UX",
+      "Design Systems",
+      "Accessibility (WCAG 2.1 AA)",
+      "Inclusive Design",
+      "Responsive Design"
+    ],
+    "research_methods": [
+      "User Interviews",
+      "Usability Testing",
+      "A/B Testing",
+      "Card Sorting",
+      "Journey Mapping",
+      "Persona Development",
+      "Heuristic Evaluation",
+      "Analytics Analysis"
+    ],
+    "specialized_skills": [
+      "Information Architecture",
+      "Interaction Design",
+      "Visual Design",
+      "Prototyping",
+      "Wireframing",
+      "Design Systems Development",
+      "Cross-functional Collaboration",
+      "Stakeholder Management"
+    ]
+  },
+  "achievement_templates": {
+    "user_engagement": "Improved user engagement by {percentage}% through {method}, resulting in {additional_outcome}",
+    "conversion_optimization": "Increased conversion rates by {percentage}% via {optimization_method}, generating ${revenue_amount} in additional revenue",
+    "usability_improvement": "Enhanced task completion rates by {percentage}% through {research_method} with {participant_count}+ participants",
+    "accessibility": "Achieved WCAG {compliance_level} compliance across all designs, making {product_type} accessible to {user_group}",
+    "design_system": "Built comprehensive design system with {component_count}+ components, accelerating development by {percentage}%",
+    "research_impact": "Conducted {research_type} with {participant_count}+ users, identifying key insights that improved {metric} by {percentage}%",
+    "collaboration": "Led cross-functional team of {team_size} through {project_type}, delivering solutions that improved {business_metric} by {percentage}%",
+    "cost_reduction": "Streamlined {process_type} workflows, reducing {cost_type} by {percentage}% and saving ${cost_amount} annually"
+  },
+  "action_verbs": [
+    "Architected", "Designed", "Conducted", "Facilitated", "Collaborated", 
+    "Implemented", "Optimized", "Enhanced", "Delivered", "Led", "Created",
+    "Established", "Transformed", "Improved", "Reduced", "Increased", "Generated"
+  ],
+  "key_metrics": {
+    "user_engagement": ["25%", "30%", "40%", "35%", "45%"],
+    "conversion_rates": ["15%", "20%", "25%", "30%", "18%"],
+    "task_completion": ["20%", "25%", "35%", "40%", "28%"],
+    "bounce_rate_reduction": ["15%", "20%", "25%", "18%", "22%"],
+    "user_satisfaction": ["90%+", "92%+", "95%+", "88%+", "94%+"],
+    "development_acceleration": ["30%", "35%", "40%", "25%", "45%"]
+  },
+  "industry_keywords": {
+    "fintech": [
+      "financial services", "banking", "investment platforms", "payment systems",
+      "regulatory compliance", "KYC", "AML", "fraud detection", "risk management"
+    ],
+    "enterprise": [
+      "enterprise applications", "B2B software", "internal tools", "back-office systems",
+      "workflow optimization", "business intelligence", "data visualization"
+    ],
+    "healthcare": [
+      "healthcare applications", "medical devices", "patient experience", "HIPAA compliance",
+      "clinical workflows", "telehealth", "health records", "patient portals"
+    ],
+    "ecommerce": [
+      "e-commerce platforms", "online retail", "shopping experiences", "checkout optimization",
+      "product discovery", "personalization", "inventory management", "order fulfillment"
+    ],
+    "saas": [
+      "SaaS platforms", "subscription models", "onboarding flows", "feature adoption",
+      "user retention", "churn reduction", "product analytics", "growth metrics"
+    ]
+  },
+  "experience_levels": {
+    "senior": {
+      "years": "6+",
+      "responsibilities": [
+        "Led design teams and mentored junior designers",
+        "Defined design strategy and vision for products",
+        "Collaborated with C-suite executives and stakeholders",
+        "Established design systems and processes",
+        "Managed complex, multi-product initiatives"
+      ],
+      "impact_scale": "1M+",
+      "team_size": "5-15"
+    },
+    "mid_level": {
+      "years": "3-6",
+      "responsibilities": [
+        "Designed end-to-end user experiences",
+        "Conducted user research and usability testing",
+        "Collaborated with cross-functional teams",
+        "Contributed to design system development",
+        "Mentored junior team members"
+      ],
+      "impact_scale": "100K+",
+      "team_size": "3-8"
+    },
+    "junior": {
+      "years": "1-3",
+      "responsibilities": [
+        "Created wireframes and prototypes",
+        "Conducted user research activities",
+        "Collaborated with developers on implementation",
+        "Contributed to design system components",
+        "Participated in design reviews"
+      ],
+      "impact_scale": "10K+",
+      "team_size": "2-5"
+    }
+  },
+  "company_culture_alignment": {
+    "collaboration": "cross-functional collaboration, stakeholder engagement, team leadership",
+    "innovation": "innovative design solutions, emerging technology adoption, creative problem-solving",
+    "user_focus": "user-centered design, customer empathy, human-centered approach",
+    "quality": "design excellence, attention to detail, high-quality deliverables",
+    "growth": "continuous learning, skill development, career advancement",
+    "inclusion": "inclusive design, accessibility advocacy, diverse user needs"
+  }
+}

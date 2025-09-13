@@ -1,0 +1,195 @@
+{
+  "role_type": "ai_product_manager",
+  "professional_summaries": {
+    "senior": "Strategic AI Product Manager with {experience_years}+ years driving {ai_focus} initiatives that generated ${revenue_impact} in business value. Expert in {ai_specialization} with proven track record of scaling AI products from conception to {scale_metric} users. Combines deep technical understanding of {tech_stack} with strong business acumen to deliver {business_outcome_type} improvements. Led cross-functional teams through successful AI transformations, achieving {key_achievement}.",
+    "mid_level": "Results-driven AI Product Manager with {experience_years}+ years specializing in {ai_focus}. Experienced in {methodologies} and {ai_technologies} with demonstrated success in improving {key_metrics} through data-driven product decisions. Proven ability to bridge technical and business stakeholders while delivering AI solutions that drive {business_impact}.",
+    "junior": "Emerging AI Product Manager with {experience_years} years of experience in {ai_focus}. Strong foundation in {core_skills} and hands-on experience with {ai_tools}. Passionate about leveraging artificial intelligence to solve complex business problems and improve {target_metrics}. Quick learner with demonstrated ability to work effectively in fast-paced, cross-functional environments."
+  },
+  "technical_expertise": {
+    "ai_frameworks": [
+      "PyTorch",
+      "TensorFlow", 
+      "SageMaker",
+      "Hugging Face Transformers",
+      "OpenAI API",
+      "Azure ML",
+      "MLflow",
+      "Weights & Biases"
+    ],
+    "ai_concepts": [
+      "Large Language Models (LLMs)",
+      "Natural Language Processing (NLP)",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "Prompt Engineering",
+      "Fine-tuning",
+      "Transfer Learning",
+      "Model Evaluation",
+      "A/B Testing for ML"
+    ],
+    "technical_skills": [
+      "Python",
+      "SQL", 
+      "R",
+      "API Development",
+      "Data Analysis",
+      "Statistical Modeling",
+      "Data Visualization",
+      "ETL Pipelines",
+      "Vector Databases",
+      "Cloud Platforms (AWS/Azure/GCP)"
+    ],
+    "product_methodologies": [
+      "Agile/Scrum",
+      "Design Thinking",
+      "Lean Startup",
+      "Jobs-to-be-Done",
+      "OKRs",
+      "Product Analytics", 
+      "User Story Mapping",
+      "Roadmap Planning",
+      "Stakeholder Management",
+      "Cross-functional Leadership"
+    ]
+  },
+  "achievement_templates": {
+    "revenue_growth": "Drove ${amount} in incremental revenue by launching {ai_solution}, achieving {percentage}% {business_metric} improvement",
+    "cost_reduction": "Reduced operational costs by ${amount} annually through {ai_automation}, improving efficiency by {percentage}%",
+    "model_performance": "Improved {model_metric} from {baseline} to {improved_score}, resulting in {business_impact}",
+    "user_engagement": "Increased user engagement by {percentage}% through {ai_feature}, driving {additional_metric} improvements",
+    "automation_impact": "Automated {process} using {ai_technology}, reducing {time_metric} by {percentage}% and saving {cost_amount}",
+    "product_launch": "Led end-to-end launch of {ai_product} reaching {user_scale} users and generating {revenue_metric} within {timeframe}",
+    "team_leadership": "Managed cross-functional team of {team_size} engineers and data scientists, delivering {deliverable} that improved {kpi} by {percentage}%",
+    "research_implementation": "Translated cutting-edge {research_area} research into production features, achieving {technical_metric} performance gains"
+  },
+  "action_verbs": [
+    "Orchestrated", "Architected", "Spearheaded", "Executed", "Implemented", 
+    "Optimized", "Scaled", "Delivered", "Launched", "Drove", "Generated",
+    "Established", "Transformed", "Accelerated", "Streamlined", "Enhanced"
+  ],
+  "key_metrics": {
+    "revenue_impact": ["$1M", "$2M", "$3M", "$5M", "$10M"],
+    "yoy_growth": ["45%", "50%", "65%", "40%", "55%"],
+    "efficiency_gains": ["25%", "30%", "40%", "35%", "50%"],
+    "cost_savings": ["$500K", "$1M", "$2M", "$3M", "$5M"],
+    "user_scale": ["100K", "500K", "1M", "2M", "5M"],
+    "model_accuracy": ["85%", "90%", "92%", "95%", "88%"],
+    "latency_improvement": ["20%", "30%", "40%", "25%", "35%"]
+  },
+  "ai_specializations": {
+    "nlp": [
+      "natural language processing", "large language models", "text analysis",
+      "sentiment analysis", "chatbots", "conversational AI", "document processing"
+    ],
+    "computer_vision": [
+      "computer vision", "image recognition", "object detection", "facial recognition",
+      "OCR", "medical imaging", "autonomous systems", "quality inspection"
+    ],
+    "predictive_analytics": [
+      "predictive modeling", "forecasting", "recommendation systems", "customer analytics",
+      "risk modeling", "demand planning", "fraud detection", "churn prediction"
+    ],
+    "automation": [
+      "process automation", "workflow optimization", "intelligent automation",
+      "robotic process automation", "decision engines", "smart routing"
+    ],
+    "personalization": [
+      "personalization engines", "content recommendation", "dynamic pricing",
+      "customer segmentation", "behavioral targeting", "adaptive interfaces"
+    ]
+  },
+  "industry_keywords": {
+    "fintech": [
+      "financial services", "algorithmic trading", "risk assessment", "fraud detection",
+      "credit scoring", "regulatory compliance", "robo-advisors", "blockchain AI"
+    ],
+    "healthcare": [
+      "medical AI", "diagnostic tools", "drug discovery", "clinical decision support",
+      "medical imaging", "patient monitoring", "electronic health records", "telehealth AI"
+    ],
+    "ecommerce": [
+      "recommendation systems", "dynamic pricing", "inventory optimization", "customer analytics",
+      "search optimization", "fraud prevention", "supply chain AI", "personalization"
+    ],
+    "enterprise": [
+      "business intelligence", "process automation", "predictive analytics", "customer service AI",
+      "sales intelligence", "workforce optimization", "document processing", "decision support"
+    ],
+    "autonomous": [
+      "autonomous vehicles", "robotics", "computer vision", "sensor fusion",
+      "path planning", "real-time processing", "safety systems", "edge computing"
+    ]
+  },
+  "business_impact_metrics": {
+    "productivity": [
+      "40% increase in team productivity through AI adoption",
+      "50% reduction in manual processing time",
+      "30% improvement in decision-making speed",
+      "60% automation of routine tasks"
+    ],
+    "quality": [
+      "95% reduction in error rates",
+      "90% improvement in accuracy",
+      "85% consistency in outputs", 
+      "99% uptime for AI systems"
+    ],
+    "customer_satisfaction": [
+      "25% improvement in customer satisfaction scores",
+      "40% reduction in response time",
+      "30% increase in customer retention",
+      "50% improvement in first-call resolution"
+    ],
+    "revenue": [
+      "45% year-over-year revenue growth",
+      "$2M+ in additional annual revenue",
+      "30% increase in average order value",
+      "25% improvement in conversion rates"
+    ]
+  },
+  "experience_levels": {
+    "senior": {
+      "years": "7+",
+      "responsibilities": [
+        "Defined AI product strategy and vision across multiple products",
+        "Led AI transformation initiatives for enterprise organizations", 
+        "Managed portfolios of AI products generating $10M+ revenue",
+        "Built and scaled AI/ML teams from 5 to 25+ members",
+        "Established AI governance and ethics frameworks"
+      ],
+      "impact_scale": "10M+",
+      "budget_size": "$5M+"
+    },
+    "mid_level": {
+      "years": "4-7",
+      "responsibilities": [
+        "Owned end-to-end AI product lifecycle",
+        "Collaborated with ML engineers and data scientists",
+        "Defined AI product requirements and success metrics",
+        "Conducted market research and competitive analysis",
+        "Managed stakeholder relationships and expectations"
+      ],
+      "impact_scale": "1M+",
+      "budget_size": "$1M+"
+    },
+    "junior": {
+      "years": "2-4", 
+      "responsibilities": [
+        "Supported AI product development initiatives",
+        "Conducted user research and data analysis",
+        "Worked with engineering teams on feature implementation",
+        "Monitored AI model performance and metrics",
+        "Contributed to product documentation and processes"
+      ],
+      "impact_scale": "100K+",
+      "budget_size": "$500K+"
+    }
+  },
+  "model_metrics": {
+    "classification": ["Accuracy", "Precision", "Recall", "F1-score", "AUC-ROC"],
+    "regression": ["MAE", "RMSE", "R-squared", "MAPE"],
+    "nlp": ["BLEU", "ROUGE", "Perplexity", "BERT Score"],
+    "ranking": ["NDCG", "MAP", "MRR", "Click-through Rate"],
+    "business": ["Conversion Rate", "Customer Lifetime Value", "Churn Rate", "Revenue per User"]
+  }
+}
